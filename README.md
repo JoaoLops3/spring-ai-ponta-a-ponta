@@ -16,7 +16,7 @@ Leitura feita: capítulos 1, 2 e 3.
 
 Código do capítulo 3: os três programas em `capitulos/03-aprofundando-se-na-ia/`.
 
-Próximo: capítulo 4, instalar e usar o Ollama. Sem projeto Java.
+Capítulo 4: Ollama instalado e `llama3.2` testado no chat. A evidência está em `capitulos/04-ollama/README.md`.
 
 ## Mapa
 
@@ -25,7 +25,7 @@ Próximo: capítulo 4, instalar e usar o Ollama. Sem projeto Java.
 | 1 | `01-introducao` | Leitura. Sem projeto. |
 | 2 | `02-conceitos-do-spring-ai` | Leitura. Conceitos usados no resto do livro. Sem projeto. |
 | 3 | `03-aprofundando-se-na-ia` | Três programas Java. Mapa, execução e resultados no README do capítulo. |
-| 4 | `04-ollama` | Instalar e usar o Ollama. Sem projeto. |
+| 4 | `04-ollama` | Ollama e `llama3.2`. Sem projeto Java. Evidência do chat no README. |
 | 5 | `05-primeira-aplicacao/springai-comedyclub` | Primeira aplicação Spring AI com Ollama. |
 | 6 | `06-melhores-prompts/springai-totaltranslator` | Histórico de chat com Ollama. |
 | 6.1 | `06-melhores-prompts/springai-twingpt` | Dois modelos na mesma aplicação. |
