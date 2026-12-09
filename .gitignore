@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+*.iml
+.vscode/
+target/
+*.class
+.env
+.env.*
+!.env.example
+livro base/
