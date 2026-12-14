@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: comedyclub
+  ai:
+    ollama:
+      chat:
+        model: phi3
+
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: DEBUG
+
+server:
+  port: 11000
+  error:
+    include-message: always
+    include-stacktrace: never
+
+springdoc:
+  cache:
+    disabled: true
+  swagger-ui:
+    display-request-duration: true
+    use-root-path: true
+    groups-order: DESC
+    operationsSorter: method
+  version: 1.0
