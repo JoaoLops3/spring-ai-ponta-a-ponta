@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: twingpt
+
+server:
+  port: 13000
+  error:
+    include-message: always
+    include-stacktrace: never
+
+springdoc:
+  cache:
+    disabled: true
+  swagger-ui:
+    display-request-duration: true
+    use-root-path: true
+    groups-order: DESC
+    operationsSorter: method
+  version: 1.0

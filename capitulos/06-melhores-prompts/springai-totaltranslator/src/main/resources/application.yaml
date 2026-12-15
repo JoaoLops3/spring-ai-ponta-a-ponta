@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: totaltranslator
+  ai:
+    chat:
+      memory:
+        repository:
+          jdbc:
+            initialize-schema: always
+    ollama:
+      chat:
+        model: ministral-3:3b
+        options:
+          temperature: 0.2
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: DEBUG
+
+server:
+  port: 12000
+  error:
+    include-message: always
+    include-stacktrace: never
+
+springdoc:
+  cache:
+    disabled: true
+  swagger-ui:
+    display-request-duration: true
+    use-root-path: true
+    groups-order: DESC
+    operationsSorter: method
+  version: 1.0

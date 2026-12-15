@@ -12,13 +12,15 @@ Chave de API (OpenAI, Groq e similares) entra em `.env` do projeto, nunca no có
 
 ## Onde você está
 
-Leitura feita: capítulos 1 a 5.
+Leitura feita: capítulos 1 a 6.
 
 Código do capítulo 3: os três programas em `capitulos/03-aprofundando-se-na-ia/`.
 
 Capítulo 4: Ollama instalado e `llama3.2` testado no chat. A evidência está em `capitulos/04-ollama/README.md`.
 
 Capítulo 5: `springai-comedyclub` sobe com o `phi3` na porta 11000. O resultado das chamadas está em `capitulos/05-primeira-aplicacao/README.md`.
+
+Capítulo 6: tradutor na porta 12000 e dois modelos na porta 13000. O resultado está em `capitulos/06-melhores-prompts/README.md`.
 
 ## Mapa
 
@@ -29,8 +31,8 @@ Capítulo 5: `springai-comedyclub` sobe com o `phi3` na porta 11000. O resultado
 | 3 | `03-aprofundando-se-na-ia` | Três programas Java. Mapa, execução e resultados no README do capítulo. |
 | 4 | `04-ollama` | Ollama e `llama3.2`. Sem projeto Java. Evidência do chat no README. |
 | 5 | `05-primeira-aplicacao/springai-comedyclub` | API de piadas com Spring AI e `phi3`. Como rodar e o resultado estão no README. |
-| 6 | `06-melhores-prompts/springai-totaltranslator` | Histórico de chat com Ollama. |
-| 6.1 | `06-melhores-prompts/springai-twingpt` | Dois modelos na mesma aplicação. |
+| 6 | `06-melhores-prompts/springai-totaltranslator` | Tradutor com ordem de sistema, proteção de assunto e memória no Postgres. |
+| 6.1 | `06-melhores-prompts/springai-twingpt` | `phi3` e `ministral-3:3b` na mesma aplicação. |
 | 7 | `07-openai/springai-comedyclub-openai` | Multimídia com OpenAI. |
 | 7 | `07-openai/springai-comedyclub-groq` | Chat com Groq. |
 | 8 | `08-rag/springai-vendotudo` | RAG. |
