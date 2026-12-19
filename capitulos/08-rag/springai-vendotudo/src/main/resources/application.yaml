@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: vendo-tudo
+  ai:
+    ollama:
+      chat:
+        model: llama3.2
+      embedding:
+        model: mxbai-embed-large
+    vectorstore:
+      pgvector:
+        # mxbai-embed-large = 1024 dims (o PDF cita 1536, típico de outros embeddings)
+        dimensions: 1024
+        distance-type: COSINE_DISTANCE
+        index-type: HNSW
+        initialize-schema: true
+  datasource:
+    username: admin
+    password: admin
+    url: jdbc:postgresql://localhost/vendotudo_vectordb
+
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: DEBUG
+
+server:
+  port: 16000
+  error:
+    include-message: always
+    include-stacktrace: never
+
+springdoc:
+  cache:
+    disabled: true
+  swagger-ui:
+    display-request-duration: true
+    use-root-path: true
+    groups-order: DESC
+    operationsSorter: method
+  version: 1.0

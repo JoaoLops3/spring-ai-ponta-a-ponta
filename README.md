@@ -12,35 +12,34 @@ Chave de API (OpenAI, Groq e similares) entra em `.env` do projeto, nunca no có
 
 ## Onde você está
 
-Leitura feita: capítulos 1 a 6.
+Leitura e código: capítulos 1 a 11.
 
-Código do capítulo 3: os três programas em `capitulos/03-aprofundando-se-na-ia/`.
-
-Capítulo 4: Ollama instalado e `llama3.2` testado no chat. A evidência está em `capitulos/04-ollama/README.md`.
-
-Capítulo 5: `springai-comedyclub` sobe com o `phi3` na porta 11000. O resultado das chamadas está em `capitulos/05-primeira-aplicacao/README.md`.
-
-Capítulo 6: tradutor na porta 12000 e dois modelos na porta 13000. O resultado está em `capitulos/06-melhores-prompts/README.md`.
+| Cap. | Status |
+| --- | --- |
+| 1–4 | Leitura / Ollama / programas do cap. 3 |
+| 5 | Comedy club Ollama `phi3` (11000) OK |
+| 6 | Tradutor + TwinGPT OK |
+| 7 | Groq OK; OpenAI sem crédito na conta |
+| 8 | RAG `vendotudo` (16000) OK |
+| 9 | Cinema MCP (20000) + cliente (17000) OK |
+| 10 | `RAGVendedorEvaluationTest` 4/4 OK |
+| 11 | Conclusão (sem projeto) |
 
 ## Mapa
 
 | Cap. | Pasta | O que tem |
 | --- | --- | --- |
 | 1 | `01-introducao` | Leitura. Sem projeto. |
-| 2 | `02-conceitos-do-spring-ai` | Leitura. Conceitos usados no resto do livro. Sem projeto. |
-| 3 | `03-aprofundando-se-na-ia` | Três programas Java. Mapa, execução e resultados no README do capítulo. |
-| 4 | `04-ollama` | Ollama e `llama3.2`. Sem projeto Java. Evidência do chat no README. |
-| 5 | `05-primeira-aplicacao/springai-comedyclub` | API de piadas com Spring AI e `phi3`. Como rodar e o resultado estão no README. |
-| 6 | `06-melhores-prompts/springai-totaltranslator` | Tradutor com ordem de sistema, proteção de assunto e memória no Postgres. |
-| 6.1 | `06-melhores-prompts/springai-twingpt` | `phi3` e `ministral-3:3b` na mesma aplicação. |
-| 7 | `07-openai/springai-comedyclub-openai` | Multimídia com OpenAI. |
-| 7 | `07-openai/springai-comedyclub-groq` | Chat com Groq. |
-| 8 | `08-rag/springai-vendotudo` | RAG. |
-| 9 | `09-tooling/springai-comedyclub-mcp` | Cliente MCP. |
-| 9.1 | `09-tooling/springai-cinema` | Servidor MCP. |
-| 10 | `10-seguranca` | Segurança e avaliação de modelo. O código novo entra no `springai-vendotudo`, não num projeto à parte. |
+| 2 | `02-conceitos-do-spring-ai` | Leitura. Sem projeto. |
+| 3 | `03-aprofundando-se-na-ia` | Três programas Java. |
+| 4 | `04-ollama` | Ollama e `llama3.2`. |
+| 5 | `05-primeira-aplicacao/springai-comedyclub` | API de piadas com `phi3`. |
+| 6 | `06-melhores-prompts/springai-totaltranslator` | Tradutor + memória Postgres. |
+| 6.1 | `06-melhores-prompts/springai-twingpt` | Dois modelos. |
+| 7 | `07-openai/springai-comedyclub-openai` | Multimídia OpenAI (falta crédito). |
+| 7 | `07-openai/springai-comedyclub-groq` | Chat Groq OK. |
+| 8 | `08-rag/springai-vendotudo` | RAG + tooling. |
+| 9 | `09-tooling/springai-comedyclub-mcp` | Cliente MCP (porta 17000). |
+| 9.1 | `09-tooling/springai-cinema` | Servidor MCP (20000). |
+| 10 | `10-seguranca` | Avaliação no `vendotudo`. |
 | 11 | `11-conclusao` | Fechamento. Sem projeto. |
-
-## Como a gente trabalha daqui pra frente
-
-Um capítulo por vez. A pasta do capítulo só recebe código quando você chegar nele. Quando o capítulo estiver rodando (sucesso, borda e falha), a gente marca aqui e segue.

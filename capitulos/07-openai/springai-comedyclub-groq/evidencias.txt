@@ -1,0 +1,9 @@
+=== /api/nova-piada-tech4 (stream) ===
+Um programador entra num bar, pede uma cerveja e o barman diz: “Desculpe, aqui só servimos *bugs* gratuitos!”  
+
+Um programador entra num bar, pede uma cerveja e o barman diz: “Desculpe, aqui só servimos *bugs* gratuitos!”  
+
+Um programador entra num bar, pede uma cerveja e o barman diz: “Desculpe, aqui só servimos *bugs* gratuitos!”
+HTTP 200 time=1.514371s
+
+=== advisor log ===

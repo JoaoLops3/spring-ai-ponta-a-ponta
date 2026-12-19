@@ -9,3 +9,7 @@ target/
 !.env.example
 livro base/
 .tmp-pdfvenv/
+
+# Logs e dados locais
+*.log
+**/postgresql-data/
